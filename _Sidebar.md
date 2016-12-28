@@ -3,4 +3,4 @@
 * Optical image
 * [Absorptions and eye movements](Cone-absorptions)
 * [Photocurrent](Cone-photocurrent)
-* Computational observer
+* [Computational SVM observer](Computational-SVM-observer)
