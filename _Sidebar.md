@@ -1,6 +1,6 @@
-Home
-Stimuli
-Optical image
-Cone absorptions
-Cone photocurrent
-Computational observer
+* [Home](https://github.com/isetbio/WLVernierAcuity/wiki)
+* [Stimuli]
+* Optical image
+* Cone absorptions
+* Cone photocurrent
+* Computational observer
